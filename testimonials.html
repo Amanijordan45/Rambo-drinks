@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avis Clients — Rambo Drinks</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><span class="logo-r">R</span>ambo <span class="logo-accent">Drinks</span></a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="about.html">À Propos</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="testimonials.html" class="active">Avis</a></li>
+        <li><a href="contact.html" class="nav-cta">Nous Contacter</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?w=1800&q=85" alt="Avis clients" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="page-hero-content">
+      <p class="hero-eyebrow reveal-up">— La Voix de nos Clients</p>
+      <h1 class="reveal-up delay-1">Ils Nous Font<br /><em>Confiance</em></h1>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="review-stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item scroll-reveal">
+          <span class="stat-num" data-target="4.9">0</span>
+          <span class="stat-label">Note Moyenne</span>
+          <div class="stat-stars">⭐⭐⭐⭐⭐</div>
+        </div>
+        <div class="stat-item scroll-reveal delay-1">
+          <span class="stat-num" data-target="1200">0</span>
+          <span class="stat-label">Clients Satisfaits</span>
+        </div>
+        <div class="stat-item scroll-reveal delay-2">
+          <span class="stat-num" data-target="98">0</span>
+          <span class="stat-label">% de Retours Positifs</span>
+        </div>
+        <div class="stat-item scroll-reveal delay-3">
+          <span class="stat-num" data-target="6">0</span>
+          <span class="stat-label">Années d'Excellence</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED REVIEW (CAROUSEL) -->
+  <section class="featured-review">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="eyebrow">Témoignages</span>
+        <h2>Ce Qu'ils Disent de Nous</h2>
+      </div>
+
+      <div class="carousel scroll-reveal">
+        <div class="carousel-track" id="carouselTrack">
+
+          <div class="carousel-slide">
+            <div class="review-card featured-rc">
+              <div class="review-quote-icon">❝</div>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p>"Rambo Drinks, c'est bien plus qu'un simple bar. C'est une expérience. Le Rambo Sunset est devenu ma commande habituelle chaque vendredi. L'équipe est accueillante, le service rapide, et les boissons toujours fraîches. Je recommande à 100 % !"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">A</div>
+                <div>
+                  <strong>Amara Konaté</strong>
+                  <span>Cliente fidèle depuis 2021</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <div class="review-card featured-rc">
+              <div class="review-quote-icon">❝</div>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p>"Le meilleur milkshake choco que j'ai goûté de toute ma vie à Kampala. La texture est parfaite, pas trop sucrée, et la crème fouettée est divine. Je suis venue avec ma famille et tout le monde a adoré. On reviendra très bientôt !"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">S</div>
+                <div>
+                  <strong>Sandra Nakato</strong>
+                  <span>Cliente régulière</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <div class="review-card featured-rc">
+              <div class="review-quote-icon">❝</div>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p>"J'ai découvert Rambo Drinks par hasard et c'est l'une des meilleures surprises de l'année. Ambiance premium, musique parfaite, boissons créatives. Le Red Warrior est un chef-d'œuvre. Franchement, cet endroit mérite d'être connu !"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">D</div>
+                <div>
+                  <strong>David Otieno</strong>
+                  <span>Entrepreneur, Nairobi</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <div class="review-card featured-rc">
+              <div class="review-quote-icon">❝</div>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p>"Très bon service, boissons fraîches et personnel souriant. J'ai commandé un Green Boost et un Tropical Bliss — les deux étaient délicieux. L'endroit est propre, bien décoré, et l'ambiance est vraiment agréable. Parfait pour se détendre."</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">F</div>
+                <div>
+                  <strong>Fatou Mbaye</strong>
+                  <span>Professeure, Kampala</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-slide">
+            <div class="review-card featured-rc">
+              <div class="review-quote-icon">❝</div>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p>"Je viens ici pour mes réunions d'affaires et ça fait toujours bonne impression sur mes clients. La qualité est constante, les prix sont raisonnables, et l'équipe est très professionnelle. Rambo Drinks, c'est la référence à Kampala !"</p>
+              <div class="reviewer">
+                <div class="reviewer-avatar">J</div>
+                <div>
+                  <strong>Jean-Pierre Mugisha</strong>
+                  <span>Directeur commercial</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevBtn" aria-label="Précédent">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <button class="carousel-btn" id="nextBtn" aria-label="Suivant">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRID REVIEWS -->
+  <section class="grid-reviews">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="eyebrow">Encore Plus d'Avis</span>
+        <h2>Toujours Satisfaits</h2>
+      </div>
+      <div class="reviews-masonry">
+        <div class="review-mini scroll-reveal">
+          <div class="stars-sm">⭐⭐⭐⭐⭐</div>
+          <p>"Cocktails sublimes. Je n'ai jamais rien bu d'aussi frais à Kampala."</p>
+          <strong>— Grace A.</strong>
+        </div>
+        <div class="review-mini scroll-reveal delay-1">
+          <div class="stars-sm">⭐⭐⭐⭐⭐</div>
+          <p>"Le service est impeccable. Toujours le sourire, toujours à l'heure."</p>
+          <strong>— Malik T.</strong>
+        </div>
+        <div class="review-mini scroll-reveal delay-2">
+          <div class="stars-sm">⭐⭐⭐⭐⭐</div>
+          <p>"Meilleur endroit pour fêter un anniversaire. Ambiance de folie !"</p>
+          <strong>— Priya S.</strong>
+        </div>
+        <div class="review-mini scroll-reveal">
+          <div class="stars-sm">⭐⭐⭐⭐⭐</div>
+          <p>"Le Choco Royal est un péché mignon que je ne peux plus éviter."</p>
+          <strong>— Olivier M.</strong>
+        </div>
+        <div class="review-mini scroll-reveal delay-1">
+          <div class="stars-sm">⭐⭐⭐⭐⭐</div>
+          <p>"Des prix accessibles pour une qualité premium. Bravo Rambo Drinks !"</p>
+          <strong>— Aïcha B.</strong>
+        </div>
+        <div class="review-mini scroll-reveal delay-2">
+          <div class="stars-sm">⭐⭐⭐⭐⭐</div>
+          <p>"Le Green Boost me donne de l'énergie pour toute la journée. Incroyable."</p>
+          <strong>— Bernard K.</strong>
+        </div>
+        <div class="review-mini scroll-reveal">
+          <div class="stars-sm">⭐⭐⭐⭐⭐</div>
+          <p>"J'y amène tous mes amis. C'est devenu notre QG du weekend."</p>
+          <strong>— Cécile N.</strong>
+        </div>
+        <div class="review-mini scroll-reveal delay-1">
+          <div class="stars-sm">⭐⭐⭐⭐⭐</div>
+          <p>"Enfin un bar qui prend soin de ses clients ! Merci Rambo Drinks."</p>
+          <strong>— Hassan D.</strong>
+        </div>
+        <div class="review-mini scroll-reveal delay-2">
+          <div class="stars-sm">⭐⭐⭐⭐⭐</div>
+          <p>"La meilleure eau aromatisée de ma vie. Simple mais parfaite."</p>
+          <strong>— Isabelle F.</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAVE REVIEW CTA -->
+  <section class="cta-band scroll-reveal">
+    <div class="container">
+      <h2>Vous Avez Visité Rambo Drinks ?</h2>
+      <p>Partagez votre expérience et rejoignez notre communauté de clients heureux.</p>
+      <div class="cta-band-actions">
+        <a href="contact.html" class="btn btn-primary">Laisser un Avis</a>
+        <a href="menu.html" class="btn btn-ghost">Voir le Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-r">R</span>ambo <span class="logo-accent">Drinks</span></a>
+          <p>Un bar premium au cœur de Kampala.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À Propos</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="testimonials.html">Avis</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>📍 Kampala, Ouganda</p>
+          <p>📞 +256 700 000 000</p>
+          <p>✉️ hello@rambodrinks.com</p>
+        </div>
+        <div class="footer-hours">
+          <h4>Horaires</h4>
+          <p>Lun – Ven : 8h – 22h</p>
+          <p>Samedi : 9h – 23h</p>
+          <p>Dimanche : 10h – 21h</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Rambo Drinks. Tous droits réservés.</p>
+        <p>Fait avec ❤️ à Kampala</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

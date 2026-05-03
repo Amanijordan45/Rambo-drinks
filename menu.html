@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Rambo Drinks</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><span class="logo-r">R</span>ambo <span class="logo-accent">Drinks</span></a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="about.html">À Propos</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="testimonials.html">Avis</a></li>
+        <li><a href="contact.html" class="nav-cta">Nous Contacter</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=1800&q=85" alt="Menu" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="page-hero-content">
+      <p class="hero-eyebrow reveal-up">— Nos Créations</p>
+      <h1 class="reveal-up delay-1">Notre<br /><em>Menu</em></h1>
+    </div>
+  </section>
+
+  <!-- MENU FILTERS -->
+  <section class="menu-section">
+    <div class="container">
+      <div class="menu-filters scroll-reveal">
+        <button class="filter-btn active" data-filter="all">Tout</button>
+        <button class="filter-btn" data-filter="cocktail">Cocktails</button>
+        <button class="filter-btn" data-filter="jus">Jus Frais</button>
+        <button class="filter-btn" data-filter="milkshake">Milkshakes</button>
+        <button class="filter-btn" data-filter="eau">Eaux Aromatisées</button>
+      </div>
+
+      <!-- COCKTAILS -->
+      <div class="menu-category scroll-reveal">
+        <div class="category-header">
+          <span class="eyebrow">Créations de nos Barmen</span>
+          <h2>Cocktails</h2>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+
+          <div class="menu-card" data-cat="cocktail">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&q=80" alt="Rambo Sunset" />
+              <span class="menu-badge">Populaire</span>
+            </div>
+            <div class="menu-card-body">
+              <h3>Rambo Sunset</h3>
+              <p>Jus de mangue, grenadine, citron, glace pilée</p>
+              <div class="menu-card-footer">
+                <span class="price">5 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="cocktail">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=500&q=80" alt="Tropical Bliss" />
+            </div>
+            <div class="menu-card-body">
+              <h3>Tropical Bliss</h3>
+              <p>Ananas, coco, citron vert, menthe fraîche</p>
+              <div class="menu-card-footer">
+                <span class="price">5500 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="cocktail">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1570598912132-0ba1dc952b7d?w=500&q=80" alt="Red Warrior" />
+              <span class="menu-badge new">Nouveau</span>
+            </div>
+            <div class="menu-card-body">
+              <h3>Red Warrior</h3>
+              <p>Hibiscus, fraise, citron, sirop de canne</p>
+              <div class="menu-card-footer">
+                <span class="price">6 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="cocktail">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500&q=80" alt="Blue Lagoon" />
+            </div>
+            <div class="menu-card-body">
+              <h3>Blue Lagoon</h3>
+              <p>Citron bleu, sirop violet, eau pétillante, glace</p>
+              <div class="menu-card-footer">
+                <span class="price">5 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- JUS -->
+          <div class="menu-card" data-cat="jus">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?w=500&q=80" alt="Green Boost" />
+              <span class="menu-badge">Coup de ♥</span>
+            </div>
+            <div class="menu-card-body">
+              <h3>Green Boost</h3>
+              <p>Épinards, ananas, gingembre, citron vert</p>
+              <div class="menu-card-footer">
+                <span class="price">3 500 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="jus">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1600271772470-bd22a42787b3?w=500&q=80" alt="Orange Matin" />
+            </div>
+            <div class="menu-card-body">
+              <h3>Orange Matin</h3>
+              <p>Oranges fraîches pressées, zeste, glaçons</p>
+              <div class="menu-card-footer">
+                <span class="price">3 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="jus">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1619604058710-2e2e0a8fb1c9?w=500&q=80" alt="Passion Tropical" />
+            </div>
+            <div class="menu-card-body">
+              <h3>Passion Tropical</h3>
+              <p>Fruit de la passion, mangue, ananas, menthe</p>
+              <div class="menu-card-footer">
+                <span class="price">4 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="jus">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1568909344668-6f14a07b56a0?w=500&q=80" alt="Betterave Power" />
+            </div>
+            <div class="menu-card-body">
+              <h3>Betterave Power</h3>
+              <p>Betterave, pomme, gingembre, citron</p>
+              <div class="menu-card-footer">
+                <span class="price">4 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- MILKSHAKES -->
+          <div class="menu-card" data-cat="milkshake">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500&q=80" alt="Choco Royal" />
+              <span class="menu-badge">Populaire</span>
+            </div>
+            <div class="menu-card-body">
+              <h3>Choco Royal</h3>
+              <p>Chocolat belge, lait entier, crème fouettée</p>
+              <div class="menu-card-footer">
+                <span class="price">6 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="milkshake">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?w=500&q=80" alt="Fraise Velours" />
+            </div>
+            <div class="menu-card-body">
+              <h3>Fraise Velours</h3>
+              <p>Fraises fraîches, lait, glace vanille, chantilly</p>
+              <div class="menu-card-footer">
+                <span class="price">6 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="milkshake">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=500&q=80" alt="Caramel Dream" />
+              <span class="menu-badge new">Nouveau</span>
+            </div>
+            <div class="menu-card-body">
+              <h3>Caramel Dream</h3>
+              <p>Caramel beurre salé, lait, glace, noix de cajou</p>
+              <div class="menu-card-footer">
+                <span class="price">7 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="milkshake">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=500&q=80" alt="Oreo Night" />
+            </div>
+            <div class="menu-card-body">
+              <h3>Oreo Night</h3>
+              <p>Biscuits Oreo, lait, crème glacée, chocolat</p>
+              <div class="menu-card-footer">
+                <span class="price">7 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- EAUX -->
+          <div class="menu-card" data-cat="eau">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=500&q=80" alt="Eau Citron Menthe" />
+            </div>
+            <div class="menu-card-body">
+              <h3>Citron & Menthe</h3>
+              <p>Eau pétillante, citron, menthe fraîche, glaçons</p>
+              <div class="menu-card-footer">
+                <span class="price">2 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="eau">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1548946526-f69e2424cf45?w=500&q=80" alt="Eau Rose" />
+            </div>
+            <div class="menu-card-body">
+              <h3>Rose & Framboise</h3>
+              <p>Eau plate, pétales de rose, framboise, miel</p>
+              <div class="menu-card-footer">
+                <span class="price">2 500 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card" data-cat="eau">
+            <div class="menu-card-img">
+              <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500&q=80" alt="Eau Concombre" />
+            </div>
+            <div class="menu-card-body">
+              <h3>Concombre & Basilic</h3>
+              <p>Eau plate, concombre, basilic frais, citron</p>
+              <div class="menu-card-footer">
+                <span class="price">2 000 UGX</span>
+                <a href="contact.html" class="btn-sm">Commander</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-r">R</span>ambo <span class="logo-accent">Drinks</span></a>
+          <p>Un bar premium au cœur de Kampala.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À Propos</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="testimonials.html">Avis</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>📍 Kampala, Ouganda</p>
+          <p>📞 +256 782330281</p>
+          <p>✉️ hello@rambodrinks.com</p>
+        </div>
+        <div class="footer-hours">
+          <h4>Horaires</h4>
+          <p>Lun – Ven : 8h – 22h</p>
+          <p>Samedi : 9h – 23h</p>
+          <p>Dimanche : 10h – 21h</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Rambo Drinks. Tous droits réservés.</p>
+        <p>Fait avec ❤️ à Kampala</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
